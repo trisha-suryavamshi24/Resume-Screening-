@@ -4,7 +4,7 @@
 🚀 **Live Website:** [Try TalentLens – Resume Screening System](https://8r2h8wdvwvg4tmpcoglunf.streamlit.app/)
 ## Project Overview
 
-RoleMatch is a web-based Resume Screening and Candidate Comparison System developed using Python and Streamlit. The application helps simplify the initial resume review process by comparing candidate resumes with a given job description.
+TalentLens is a web-based Resume Screening and Candidate Comparison System developed using Python and Streamlit. The application helps simplify the initial resume review process by comparing candidate resumes with a given job description.
 
 Users can enter job requirements and upload multiple resumes in PDF, DOCX, or TXT format. The system extracts relevant information from the uploaded documents and evaluates how closely each resume matches the specified job requirements.
 
@@ -59,13 +59,12 @@ The final score provides a numerical indication of how closely a resume matches 
 ## Project Structure
 
 ```text
-Resume_Screening_System_V2/
+Resume_Screening_System/
 │
 ├── app.py
 ├── style.css
 ├── requirements.txt
 ├── README.md
-└── myenv/
 ```
 
 ## Future Enhancements
@@ -78,6 +77,6 @@ Resume_Screening_System_V2/
 
 ## Conclusion
 
-RoleMatch provides a simple and interactive approach to resume analysis and candidate comparison. By combining text similarity techniques with skill-based evaluation, the application helps organize candidate information and makes the initial resume review process more structured.
+TalentLens provides a simple and interactive approach to resume analysis and candidate comparison. By combining text similarity techniques with skill-based evaluation, the application helps organize candidate information and makes the initial resume review process more structured.
 
 The project demonstrates the practical application of Python, Natural Language Processing techniques, data analysis, and web application development in the recruitment domain.
